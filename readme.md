@@ -6,9 +6,9 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-04 22:05 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-05 11:00 UTC
 
-<h3>✅ Working Streams: 154<br>❌ Dead Streams: 30</h3>
+<h3>✅ Working Streams: 153<br>❌ Dead Streams: 31</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTYyMzk4MDM1MTM6Y2RubGl2ZXR2LnR2OmI2MjY2ZWJlYjc4ZDdjZTQuYjgzYTgyMWMzNmE0NmRiYWU1YTRhZGZlMjEyYmJiZjNhMGM1NDkxNjNlODJlZDRhZmZiYzA4MGU4OGRhMzJhYg'>ABC</a></td><td>HTTP Error (403)</td></tr>
@@ -40,6 +40,7 @@
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNmOjE3OTYyMzk4MDc1NjE6Y2RubGl2ZXR2LnR2OmRiMzA5MTI1NTkwNDIwZDguYWUzZjE0Yzg1OGEyZjNmNGY0MjRhYWY1MzI2MzM3MDM1NGU1YzRhNTZkNDc4YTBlNjJmNjk1ZjM3MzUzNGNlMQ'>TSN 4</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTYyMzk4MDc3MTI6Y2RubGl2ZXR2LnR2OjhjODI0MzUyMzQ5NzI1MjMuMjg4OWZlNTFmYWVhNzdkNWJiMThiMmRlNTcyZWFhMzFmYTljNDIwNzM0ZGQ2ZmM0MGQzOThiMmExM2NkMzQyMw'>TSN 5</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTYyMzk4MDc4OTc6Y2RubGl2ZXR2LnR2OjMxZDgzNzA3NzgzYTI0YjAuZWNmN2UwYTBlNTg4YzRmNTk5OWI3OTI2MDM0MjM2ZjUwNjA1ODgxYjE5YWRhZTZhMjhhNGFkYjJkOWIyOTVhZQ'>TV ONE</a></td><td>HTTP Error (403)</td></tr>
+<tr><td><a href='https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8'>Telemundo</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d154/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMTU0OjE3OTYyMzk4MDc0MTk6Y2RubGl2ZXR2LnR2OmUzZTI5NTYzNzA4ZGU4ZDAuNzVkNmU4MzI3MWZiN2VhNTljMjdjMjZlMzE4MmJhODllZGU2Y2E0Mzc0ZmUyNzliNDYzZGJiZTM3NDBlNzY3NA'>The Travel Channel</a></td><td>HTTP Error (403)</td></tr>
 </table>
 </div>
