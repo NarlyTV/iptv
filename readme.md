@@ -6,9 +6,9 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-05 21:58 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-06 10:42 UTC
 
-<h3>✅ Working Streams: 154<br>❌ Dead Streams: 30</h3>
+<h3>✅ Working Streams: 153<br>❌ Dead Streams: 31</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTYyMzk4MDM1MTM6Y2RubGl2ZXR2LnR2OmI2MjY2ZWJlYjc4ZDdjZTQuYjgzYTgyMWMzNmE0NmRiYWU1YTRhZGZlMjEyYmJiZjNhMGM1NDkxNjNlODJlZDRhZmZiYzA4MGU4OGRhMzJhYg'>ABC</a></td><td>HTTP Error (403)</td></tr>
@@ -21,6 +21,7 @@
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTYyMzk4MDQ0NzQ6Y2RubGl2ZXR2LnR2OjkyZjEwYmY1ZDdjODVhZmEuZTY2MzY2OTc1Y2FjZjJkOWI3ZGVlMTZkNzk4OTU4MTNkNmQwNTI5NDE3YjRlNTZiZTA4MGFkNDZhZDM3NGE2Nw'>Fox Sports 2</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfc6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmM2OjE3OTYyMzk4MDQ3NjA6Y2RubGl2ZXR2LnR2OjA5ZmM1MWMzZWRlYjIwMzQuMTgxYWU1NDk1NzlkZWExOGNjNDhjNmQxMmVlODEzZTg3Y2JiNzlhMjQ1OWMwMmI1NzI4OTRhNWY1YjkwODdjYw'>History Channel (Alt)</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMyOjE3OTYyMzk4MDQ4OTg6Y2RubGl2ZXR2LnR2OjgxODlkNWVjMjUzZWViNTkuZTg3ZjcyMjJlYWU5MjJmODg1NGRiMmI0NWIyM2UyMGFmMzgwMWU5NmVmZjlkMWI2NzY4ZWJiN2YxZjRhODdhYQ'>MSG</a></td><td>HTTP Error (403)</td></tr>
+<tr><td><a href='https://frndly.keralive.workers.dev/v1/manifest/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/b5743b11-8438-4785-9975-0ad41f09c0cd/1.m3u8'>Military History</a></td><td>HTTP Error (500)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTYyMzk4MDUwMzU6Y2RubGl2ZXR2LnR2OjMzZTY4MjZmNmUyZWE3MjAuMWM2NDdmMzYwODBkYzVlMWMxYjFiY2RmMTRlOWE5NDE5NmJiNGM5NzUxZmU5ZDc2NmVhOGJhMzkwMjM4NjhlNQ'>NBC</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTYyMzk4MDUxNzE6Y2RubGl2ZXR2LnR2OjI3ZDkxNjEzY2IxN2JiM2YuNzM2MTE3YWJjZDA3N2MzZWZlN2U2NWVhMmYyNjEyYjJjNDU5ZDQ5YWJiNjU2ZmE5N2MyYWMwNzhkYzdiOTNiOQ'>NHL Network</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d28c/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjhjOjE3OTYyMzk4MDU0NTA6Y2RubGl2ZXR2LnR2OjI4ZGMzN2ZjMzc1ODQxYzkuNTRkZjgyMzI1YTQ3ODNhYmZmMDgzMjJmYmI4NmU0ZDcwMjkyNDZlOTRhMTYwNmIxNWY2Njk5M2FjZmY4NzFhZg'>Showtime Extreme</a></td><td>HTTP Error (403)</td></tr>
