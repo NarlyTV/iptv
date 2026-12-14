@@ -6,9 +6,9 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-13 08:49 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-14 05:13 UTC
 
-<h3>✅ Working Streams: 140<br>❌ Dead Streams: 44</h3>
+<h3>✅ Working Streams: 139<br>❌ Dead Streams: 45</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTYyMzk4MDM1MTM6Y2RubGl2ZXR2LnR2OmI2MjY2ZWJlYjc4ZDdjZTQuYjgzYTgyMWMzNmE0NmRiYWU1YTRhZGZlMjEyYmJiZjNhMGM1NDkxNjNlODJlZDRhZmZiYzA4MGU4OGRhMzJhYg'>ABC</a></td><td>HTTP Error (403)</td></tr>
@@ -54,6 +54,7 @@
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTYyMzk4MDc4OTc6Y2RubGl2ZXR2LnR2OjMxZDgzNzA3NzgzYTI0YjAuZWNmN2UwYTBlNTg4YzRmNTk5OWI3OTI2MDM0MjM2ZjUwNjA1ODgxYjE5YWRhZTZhMjhhNGFkYjJkOWIyOTVhZQ'>TV ONE</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d154/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMTU0OjE3OTYyMzk4MDc0MTk6Y2RubGl2ZXR2LnR2OmUzZTI5NTYzNzA4ZGU4ZDAuNzVkNmU4MzI3MWZiN2VhNTljMjdjMjZlMzE4MmJhODllZGU2Y2E0Mzc0ZmUyNzliNDYzZGJiZTM3NDBlNzY3NA'>The Travel Channel</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://tvsen6.aynaott.com/usa/index.m3u8'>USA Network</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='http://168.228.44.241:9997/play/a01n/index.m3u8'>Univision Network</a></td><td>cURL Error (7)</td></tr>
 <tr><td><a href='https://tvsen6.aynaott.com/beinsports/index.m3u8'>beIN Sports USA</a></td><td>HTTP Error (404)</td></tr>
 </table>
 </div>
