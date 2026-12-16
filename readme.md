@@ -6,9 +6,9 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-15 05:28 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-16 03:51 UTC
 
-<h3>✅ Working Streams: 146<br>❌ Dead Streams: 38</h3>
+<h3>✅ Working Streams: 145<br>❌ Dead Streams: 39</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTYyMzk4MDM1MTM6Y2RubGl2ZXR2LnR2OmI2MjY2ZWJlYjc4ZDdjZTQuYjgzYTgyMWMzNmE0NmRiYWU1YTRhZGZlMjEyYmJiZjNhMGM1NDkxNjNlODJlZDRhZmZiYzA4MGU4OGRhMzJhYg'>ABC</a></td><td>HTTP Error (403)</td></tr>
@@ -35,6 +35,7 @@
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY0OjE3OTYyMzk4MDU4NDQ6Y2RubGl2ZXR2LnR2OjI5NTRiNGYyY2IyNTA0NWEuNTgyYWQ1NmNjOTQxYTIxNWViNzJmNDhjYjNiM2YxNmRmODk4ZjkxNjk3MGNhNDhmMzE0MzQwYzE4OWJiNzI1OA'>Sky Sports Golf</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTYyMzk4MDU5Nzc6Y2RubGl2ZXR2LnR2OjdkNTM2ZDg5MjZjYjMzZDYuMDRiOTY1ZDk5Nzg5MDRlN2MwMDY1YTI3YmQ1YTk3ZDMwODlkMWYxNjAyOTVhNWI2ZGU5MDhmNGUxMDBmMTgxMA'>Sky Sports Main Event</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODczOjE3OTYyMzk4MDYxMTA6Y2RubGl2ZXR2LnR2OmE3YzA2OTVlMmZkMGI0YzcuZjg4N2M4YzlhOGY5YTA5M2EzMWZmNDczMWU3MDk0ZGMwNDQ4YmQ3MTZjN2ViNWU2Mzk0YWYwOWFlNTJjNzIyYg'>Sky Sports Mix</a></td><td>HTTP Error (403)</td></tr>
+<tr><td><a href='http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8'>Sky Sports Premier League</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODdiOjE3OTYyMzk4MDYyNTM6Y2RubGl2ZXR2LnR2OjQzYjViYjM5M2RiNjQ5NjQuNjAwNmRlOTkzOWU2MmEzYzNhZTQ2ZDVjZjc0OGIyNzYyYTU0MzJiNzA0MTdlYzQ0Y2IyMjc2YTAxM2M5Yjg2OA'>Sky Sports Racing</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY3OjE3OTYyMzk4MDYzOTE6Y2RubGl2ZXR2LnR2OjE2NDU5NzFjNzQyNmZiMGYuODdiNTg5OGE0MTNiNDg2ZDgxNzU5ZTljNmNjYzllNWI3N2M3MDQzNjg3ZTU4NWYxYWZkZTI0Y2UxYjU5M2JkNw'>Sky Sports Tennis</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTYyMzk4MDY1MzE6Y2RubGl2ZXR2LnR2OjZlNDBkNzMyZDVkZmQ5NDIuNzQ2N2Y5ZTdiMWNiOTdjMThmNTNkMmNmNzljMDg2Y2I1OWY5NmYzYzU0M2VjMzU3NDlmZTAyMTBhNTFjZTU0OA'>Space City Home Network</a></td><td>HTTP Error (403)</td></tr>
