@@ -6,9 +6,9 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-18 19:09 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-18 23:49 UTC
 
-<h3>✅ Working Streams: 144<br>❌ Dead Streams: 40</h3>
+<h3>✅ Working Streams: 143<br>❌ Dead Streams: 41</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTYyMzk4MDM1MTM6Y2RubGl2ZXR2LnR2OmI2MjY2ZWJlYjc4ZDdjZTQuYjgzYTgyMWMzNmE0NmRiYWU1YTRhZGZlMjEyYmJiZjNhMGM1NDkxNjNlODJlZDRhZmZiYzA4MGU4OGRhMzJhYg'>ABC</a></td><td>HTTP Error (403)</td></tr>
@@ -19,6 +19,7 @@
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cdd7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZGQ3OjE3OTYyMzk4MDM5MTg6Y2RubGl2ZXR2LnR2OmViNTJiYzMxZTIxZDQ2NzcuZmI5YzVjMzU3ZjRlYmVkYWU5NWExMTQ5MmJiZWM3MGZjNzAwNjEzNTczNDk2NmQ0MDlhY2M3NTE5ZjBkZWJkNQ'>BET</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjkxOjE3OTYyMzk4MDQwNTk6Y2RubGl2ZXR2LnR2OjA0OTIyMzRiM2YzY2UxZWIuMGU5MWZkMmZlZTU4ZWQ3YmU3MDFkN2RjMGUyYjVkZTZkZmU5OTcxNjI4MTQyMDk2NDgxZjkzMDE5NGJmZjdmMw'>CBS</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://tvsen5.aynaott.com/cartoonnetwork/tracks-v1a1/mono.ts.m3u8'>Cartoon Network</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8'>Cheddar</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjgwOjE3OTYyMzk4MDQxOTU6Y2RubGl2ZXR2LnR2OmQ4YjgxY2ViZDZjM2RlYTkuZjkwMDRhOGVmYzBkM2NhN2ZmNzg1MmQ1MzgxMzZkZjFhNDg4MWE4ODhjNzZkNGViYTMxYmMyODUyMWIzMGNkOA'>Chicago Sports Network</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTYyMzk4MDQzMzk6Y2RubGl2ZXR2LnR2OmFjZWIyNWExODU0NDIzZTAuOWJhY2VlOTIyNjgxYTkyMDI0MWFmYTEyYmVkYmU3ZjM3OWNiZmNjNTI5MDFlNzAyYjczNTQxNTFiMDJjMWRhZQ'>ESPNEWS</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmFlOjE3OTYyNDM4NTEyMjk6Y2RubGl2ZXR2LnR2OjRiOGU3YzYyMWVmNjMyYjAuNzUxOWE2MDJhNjdiY2Y0MjdhMjc2OWFjZWYyNjUyZjkwMGFhZmYyZTY1ZDgzNDQzYmUwYzllZDQ5YTVjOTk5NQ'>Fox</a></td><td>HTTP Error (403)</td></tr>
