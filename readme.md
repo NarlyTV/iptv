@@ -6,9 +6,9 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-19 14:27 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-19 18:41 UTC
 
-<h3>✅ Working Streams: 143<br>❌ Dead Streams: 41</h3>
+<h3>✅ Working Streams: 144<br>❌ Dead Streams: 40</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTYyMzk4MDM1MTM6Y2RubGl2ZXR2LnR2OmI2MjY2ZWJlYjc4ZDdjZTQuYjgzYTgyMWMzNmE0NmRiYWU1YTRhZGZlMjEyYmJiZjNhMGM1NDkxNjNlODJlZDRhZmZiYzA4MGU4OGRhMzJhYg'>ABC</a></td><td>HTTP Error (403)</td></tr>
@@ -44,7 +44,6 @@
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTYyMzk4MDY5NzE6Y2RubGl2ZXR2LnR2OjUyY2FmYWI1MTVjMzdlZjAuZDc5NWUzNTVkYjA3MGViNmIyNjRmZTIxYTk3MTNkMjIyNTk1ZDcyYTU1MmQ4YzMyYTI5MGJiYmE4OGJjYWIyZA'>TNT Sports 2</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTYyMzk4MDcxMTk6Y2RubGl2ZXR2LnR2OjU0OWFiYjI0MzJhOGE2MmEuMzhkOTIzM2Y1ODE1MjI3MWFkZjBlOWE0OGU0NjgxNGFlMDQ0ZGZmYWU3Yzk3ZmRmMjQ2ZjdjODZmYjMzOGMxNg'>TNT Sports 3</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTYyMzk4MDcyNTk6Y2RubGl2ZXR2LnR2OjNhMmEzMjAxNjc4YmNkNzEuYTA4OGJiMjdjMGNkM2I1YTJmMDY0ZmUzZDE3MDQyYWQxYzE2MmI3YTkxZmZmNzk5ZDY0NTE3NzcxN2M4OTA3Mw'>TNT Sports 4</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='https://tvsen5.aynaott.com/tsn2/index.m3u8'>TSN 2</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://tvsen5.aynaott.com/tsn3/index.m3u8'>TSN 3</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNmOjE3OTYyMzk4MDc1NjE6Y2RubGl2ZXR2LnR2OmRiMzA5MTI1NTkwNDIwZDguYWUzZjE0Yzg1OGEyZjNmNGY0MjRhYWY1MzI2MzM3MDM1NGU1YzRhNTZkNDc4YTBlNjJmNjk1ZjM3MzUzNGNlMQ'>TSN 4</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTYyMzk4MDc3MTI6Y2RubGl2ZXR2LnR2OjhjODI0MzUyMzQ5NzI1MjMuMjg4OWZlNTFmYWVhNzdkNWJiMThiMmRlNTcyZWFhMzFmYTljNDIwNzM0ZGQ2ZmM0MGQzOThiMmExM2NkMzQyMw'>TSN 5</a></td><td>HTTP Error (403)</td></tr>
