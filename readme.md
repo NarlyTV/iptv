@@ -6,7 +6,7 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-26 00:28 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-26 08:54 UTC
 
 <h3>✅ Working Streams: 168<br>❌ Dead Streams: 2</h3>
 <table>
