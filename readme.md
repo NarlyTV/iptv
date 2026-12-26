@@ -6,12 +6,13 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-26 08:54 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-26 19:00 UTC
 
-<h3>✅ Working Streams: 168<br>❌ Dead Streams: 2</h3>
+<h3>✅ Working Streams: 167<br>❌ Dead Streams: 3</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
 <tr><td><a href='http://12.186.20.98:5004/auto/v30.3'>MeTV</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='http://23.237.104.106:8080/USA_NBA/index.m3u8'>NBA TV</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8'>Telemundo</a></td><td>HTTP Error (403)</td></tr>
 </table>
 </div>
