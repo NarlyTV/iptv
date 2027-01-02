@@ -6,9 +6,9 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2027-01-01 21:25 UTC
+## [Base](M3U8/base.m3u8) Log @ 2027-01-02 09:28 UTC
 
-<h3>✅ Working Streams: 160<br>❌ Dead Streams: 12</h3>
+<h3>✅ Working Streams: 159<br>❌ Dead Streams: 13</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
 <tr><td><a href='https://tvsen6.aynaott.com/sdgavberybadfty67/index.m3u8'>AMC</a></td><td>HTTP Error (404)</td></tr>
@@ -19,6 +19,7 @@
 <tr><td><a href='https://tvsen6.aynaott.com/golfchavgsgADf/index.m3u8'>Golf Channel</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8'>HGTV</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8'>MGM+</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8'>NBC</a></td><td>HTTP Error (502)</td></tr>
 <tr><td><a href='https://tvsen6.aynaott.com/tlc_hdASETfbse/index.m3u8'>TLC</a></td><td>cURL Error (28)</td></tr>
 <tr><td><a href='https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8'>The Travel Channel</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://tvsen7.aynaott.com/USA/index.m3u8'>USA Network</a></td><td>HTTP Error (404)</td></tr>
